@@ -4,6 +4,17 @@
 
 ## [Unreleased]
 
+## [0.1.2] - 2026-11-30
+
+### 兼容 / Compatibility
+
+- 支持游戏正式版 0.111.1 和测试版 0.114.0，依赖 RitsuLib 0.6.16 或更高版本。
+- Supports game versions 0.111.1 stable and 0.114.0 beta. Requires RitsuLib 0.6.16 or newer.
+- 可选的 Random Foreseer 适配已在正式版 0.13.21 和测试版 0.17.1 验证。适配会检查接口，遇到不兼容版本时角色仍可游玩。
+- Optional Random Foreseer integration was verified with 0.13.21 on stable and 0.17.1 on beta. The character remains playable if the prediction adapter cannot bind.
+- 保留可直接选用莉奈娅的变更，并适配露米与连续锤击预测。
+- Includes immediate character selection for Linnea and updates Lumi and Continuous Hammer forecasts.
+
 ## [0.1.1] - 2026-11-19
 
 ### 修复 / Fixed
