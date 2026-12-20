@@ -9,7 +9,7 @@
     <EnableDynamicLoading>true</EnableDynamicLoading>
     <!-- 引用来自 scripts/restore-refs.sh,按游戏分支取对应版本 -->
     <GameRefsDir Condition="'$(GameRefsDir)' == ''">$(GAME_REFS_DIR)</GameRefsDir>
-    <GameRefsDir Condition="'$(GameRefsDir)' == ''">$(MSBuildThisFileDirectory)..\..\libs\game-0.114.0</GameRefsDir>
+    <GameRefsDir Condition="'$(GameRefsDir)' == ''">$(MSBuildThisFileDirectory)..\..\libs\game-0.115.0</GameRefsDir>
   </PropertyGroup>
 
   <ItemGroup>
@@ -33,7 +33,7 @@
     <RitsuLibDir Condition="'$(RitsuLibDir)' == ''">$(MSBuildThisFileDirectory)..\..\libs\RitsuLib</RitsuLibDir>
     <RitsuLibReferenceTarget Condition="'$(RitsuLibReferenceTarget)' == ''">$(RITSULIB_TARGET)</RitsuLibReferenceTarget>
     <RitsuLibReferenceTarget Condition="'$(RitsuLibReferenceTarget)' == ''">0.114.0</RitsuLibReferenceTarget>
-    <DefineConstants Condition="'$(RitsuLibReferenceTarget)' == '0.114.0'">$(DefineConstants);MOD_GAME_0114_0</DefineConstants>
+    <DefineConstants Condition="'$(RitsuLibReferenceTarget)' == '0.114.0'">$(DefineConstants);MOD_GAME_0114_0;MOD_GAME_0115_0</DefineConstants>
   </PropertyGroup>
   <Import Project="$(RitsuLibDir)/RitsuLib.References.props" />
 

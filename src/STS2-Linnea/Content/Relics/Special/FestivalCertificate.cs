@@ -12,7 +12,11 @@ public sealed class FestivalCertificate : LinneaRelicBase
         if (target == Owner.Creature) _damageContext = context;
         return Task.CompletedTask;
     }
+#if MOD_GAME_0115_0
+    public override decimal ModifyHpLostAfterOsty(Creature target, decimal amount, ValueProp props, Creature? dealer, CardModel? source, DamagePreviewTiming timing)
+#else
     public override decimal ModifyHpLostAfterOsty(Creature target, decimal amount, ValueProp props, Creature? dealer, CardModel? source)
+#endif
         => target == Owner.Creature && props.IsPoweredAttack() && amount > 0 && LumiCompanion.Find(Owner) is { Pile.Type: PileType.Hand }
             ? Math.Max(0, amount - 6) : amount;
     public override async Task AfterModifyingHpLostAfterOsty()
